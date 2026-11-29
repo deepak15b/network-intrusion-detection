@@ -1,0 +1,10 @@
+{
+    "model": "Gradient Boosting",
+    "accuracy": 0.980261698824573,
+    "precision": 0.9843178254051228,
+    "recall": 0.9696189495365602,
+    "f1_score": 0.9769130998702983,
+    "anomaly_precision": 0.9772727272727273,
+    "anomaly_recall": 0.9883132060771328,
+    "anomaly_f1_score": 0.9827619601007166
+}

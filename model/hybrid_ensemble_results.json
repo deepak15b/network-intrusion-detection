@@ -1,0 +1,12 @@
+{
+    "validated_weights": [
+        0.7,
+        0.15,
+        0.15
+    ],
+    "validation_f1": 0.988818667963053,
+    "accuracy": 0.9869150587713462,
+    "anomaly_precision": 0.9841698841698842,
+    "anomaly_recall": 0.9929879236462797,
+    "anomaly_f1_score": 0.9885592398681404
+}

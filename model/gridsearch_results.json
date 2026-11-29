@@ -1,0 +1,11 @@
+{
+    "best_params": {
+        "learning_rate": 0.1,
+        "max_depth": 6,
+        "n_estimators": 150
+    },
+    "accuracy": 0.9880239520958084,
+    "anomaly_precision": 0.9868268113134444,
+    "anomaly_recall": 0.9922088040514219,
+    "anomaly_f1_score": 0.9895104895104895
+}

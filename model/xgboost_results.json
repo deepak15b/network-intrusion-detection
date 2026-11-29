@@ -1,0 +1,10 @@
+{
+    "model": "XGBoost",
+    "accuracy": 0.9873586161011311,
+    "precision": 0.9885951270088128,
+    "recall": 0.981977342945417,
+    "f1_score": 0.9852751227073108,
+    "anomaly_precision": 0.9864341085271318,
+    "anomaly_recall": 0.9914296844565641,
+    "anomaly_f1_score": 0.9889255877210025
+}

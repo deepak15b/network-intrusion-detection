@@ -1,0 +1,10 @@
+{
+    "model": "Gaussian Naive Bayes",
+    "accuracy": 0.775338212463961,
+    "precision": 0.6588034188034187,
+    "recall": 0.9922760041194645,
+    "f1_score": 0.7918635709882885,
+    "anomaly_precision": 0.990530303030303,
+    "anomaly_recall": 0.6112193221659524,
+    "anomaly_f1_score": 0.7559624186942905
+}

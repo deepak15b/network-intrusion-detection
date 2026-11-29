@@ -1,0 +1,10 @@
+{
+    "model": "K-Nearest Neighbors",
+    "accuracy": 0.9756043468618318,
+    "precision": 0.9760914760914761,
+    "recall": 0.9670442842430484,
+    "f1_score": 0.9715468184169684,
+    "anomaly_precision": 0.9752417794970987,
+    "anomaly_recall": 0.9820802493182703,
+    "anomaly_f1_score": 0.9786490683229814
+}
